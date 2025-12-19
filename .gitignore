@@ -1,0 +1,54 @@
+# 빌드 출력
+build/
+out/
+cmake-build-*/
+x64/
+x86/
+
+# 컴파일된 셰이더
+shaders/compiled/
+*.cso
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# VS Code
+.vscode/.cache/
+.vscode/*.log
+
+# CMake 캐시
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# 바이너리
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+
+# 임시 파일
+*.tmp
+*.temp
+*.log
+*.bak
+~*
+
+# OS 파일
+Thumbs.db
+.DS_Store
+
+# 의존성
+vcpkg_installed/
+packages/
