@@ -1,0 +1,40 @@
+BasedOnStyle: LLVM
+Language: Cpp
+
+# 괄호를 같은 줄에 (K&R 스타일)
+BreakBeforeBraces: Attach
+
+# 들여쓰기
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# 열 제한
+ColumnLimit: 120
+
+# 접근 지정자 들여쓰기
+AccessModifierOffset: -4
+IndentAccessModifiers: false
+
+# 네임스페이스 내부 들여쓰기 안 함
+NamespaceIndentation: None
+
+# 짧은 함수 한 줄로
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+# 포인터/참조 위치
+PointerAlignment: Right
+ReferenceAlignment: Right
+
+# include 정렬
+SortIncludes: true
+IncludeBlocks: Preserve
+
+# 람다 중괄호
+AllowShortLambdasOnASingleLine: Inline
+
+# 초기화 리스트
+BreakConstructorInitializers: BeforeColon
+PackConstructorInitializers: CurrentLine

@@ -17,12 +17,10 @@
 //
 // ============================================================================
 
-class Window
-{
-  public:
+class Window {
+public:
     // 윈도우 생성 설정
-    struct Desc
-    {
+    struct Desc {
         std::wstring title = L"DX11 Engine";
         uint32 width = 1280;
         uint32 height = 720;
@@ -49,28 +47,16 @@ class Window
     bool ProcessMessages();
 
     // 접근자
-    HWND GetHandle() const
-    {
-        return m_hwnd;
-    }
-    uint32 GetWidth() const
-    {
-        return m_width;
-    }
-    uint32 GetHeight() const
-    {
-        return m_height;
-    }
+    HWND GetHandle() const { return m_hwnd; }
+    uint32 GetWidth() const { return m_width; }
+    uint32 GetHeight() const { return m_height; }
     float GetAspectRatio() const;
-    bool IsMinimized() const
-    {
-        return m_minimized;
-    }
+    bool IsMinimized() const { return m_minimized; }
 
     // 콜백 설정
     void SetResizeCallback(ResizeCallback callback);
 
-  private:
+private:
     // ========================================================================
     // 정적 윈도우 프로시저
     // ========================================================================
